@@ -14,6 +14,9 @@
                   <Item>
                     <option name="path" value="composer.json" />
                   </Item>
+                  <Item>
+                    <option name="path" value="dev/source/composer.json" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>
